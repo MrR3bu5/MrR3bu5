@@ -95,6 +95,12 @@ but *how I think* when solving security problems.
 - ⚙️ **Terraform Automation (Proxmox)**  
   Secure VM lifecycle automation using API tokens and role-based permissions.
 
+## How This Fits Together
+- `security-homelab` is the primary environment
+- `secure-remote-access` defines how access is controlled
+- `security-iac` builds the infrastructure
+- `security-ai-labs` explores experimental tooling
+
 ---
 
 ## 💼 Professional Background
