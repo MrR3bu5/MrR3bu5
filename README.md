@@ -9,6 +9,7 @@ I use hands-on labs, documentation, and automation to demonstrate not just *what
 but *how I think* when solving security problems.
 
 ---
+# 🛡️ Detection Engineering & Security Operations Portfolio
 
 ## 🔐 Current Focus
 - Proxmox-based cybersecurity home lab
