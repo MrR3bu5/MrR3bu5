@@ -117,12 +117,6 @@ Open to discussing security projects, collaboration opportunities, or just talki
 
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MrR3bu5&show_icons=true&theme=dark&hide_border=true)
-
----
-
 ## 🎓 Philosophy
 
 **Security through understanding.** The best defenders think like attackers. My homelab is where I break things to understand how to protect them better.
