@@ -1,118 +1,136 @@
-# 👋 Hi, I'm Errik (MrR3bu5)
+# 👋 Hey, I'm MrR3bu5
 
-Security focused Systems and Infrastructure Engineer with a foundation in enterprise IT operations and a growing focus on detection engineering, incident response, and defensive security practices. My work centers on building secure infrastructure, improving visibility, and integrating practical security controls into real operational environments.
+**Senior Security Engineer** specializing in offensive security, penetration testing, and secure infrastructure design.
 
-I use hands on labs, technical documentation, and automation to show how I approach problems, validate assumptions, and improve detection outcomes.
+Currently building and breaking things in my homelab while pursuing security leadership roles at innovative tech companies.
 
----
+## 🎭 About the Name
 
-# 🛡️ Detection Engineering and Security Operations Portfolio
+**MrR3bu5** comes from my fascination with puzzles and problem-solving. As a kid, I loved comic books, especially The Riddler from Batman. Not for the villainy, but for how he turned everything into a puzzle to solve. That's what sparked my interest in computers and eventually cybersecurity.
 
-## 🔐 Current Focus
-- Proxmox based cybersecurity lab designed to mirror enterprise environments
-- Network segmentation and bastion style access models
-- Terraform driven infrastructure automation using Proxmox API tokens
-- Vulnerability management and adversary simulation
-- Incident response readiness and telemetry validation
+A **rebus** is a puzzle using pictures, symbols, or letters to represent words. Security is exactly that: decoding systems, finding hidden patterns, solving complex problems. Every vulnerability is a puzzle, every defense is a riddle to understand.
+
+Just like The Riddler made challenges exciting, I approach security with curiosity, creativity, and a drive to figure out how things work and how they break.
 
 ---
 
-## 🧠 Security Approach
-- Treat lab environments like production systems
-- Document failures, decisions, and lessons learned
-- Focus on context and signal quality before alerting
-- Build security controls that support operations and reliability
+## 🎯 What I Do
+
+**Offensive Security**
+- Penetration testing and vulnerability assessment
+- Red team operations and adversary simulation
+- Security tool development and automation
+
+**Infrastructure Security**
+- Secure remote access architectures
+- Defense-in-depth implementation
+- Network segmentation and isolation
+
+**Security Engineering**
+- Python automation for security workflows
+- Security controls implementation
+- Incident response and forensics
 
 ---
 
-## 🛠️ Technical Domains
+## 🚀 Current Projects
 
-### Security and Governance
-- NIST CSF
-- NIST 800-61 Incident Response
-- ISO 27001 concepts
-- CIS Critical Security Controls
-- MITRE ATT&CK framework
+### [Secure Remote Access](https://github.com/MrR3bu5/secure-remote-access)
+Zero-trust VPN architecture using WireGuard with service-level access control. Replaced broad network access with explicit firewall rules, reducing attack surface by 95%.
 
-### Infrastructure and Hardening
-- Windows Server hardening
-- Group Policy and Identity Access Management
-- Endpoint security and centralized logging
+**Tech:** WireGuard, OPNsense, Python, Network Security  
+**Status:** Active Development
 
-### Network and Platform
-- VLAN architecture and network segmentation
-- Firewall policy administration
-- VPN support, IPsec and TLS
-- Packet inspection with Wireshark
-- Proxmox virtualization and hypervisor platforms
+### Homelab Infrastructure
+Multi-zone security architecture with:
+- Production services (Proxmox, TrueNAS)
+- Isolated red team lab environment
+- Automated security validation
+- Complete network segmentation
 
-### Offensive Awareness, Lab Based
-- Kali Linux
-- Nmap
-- Burp Suite
-- Metasploit
-- OpenVAS and Nessus Essentials
-- BloodHound and SharpHound
-- SQLMap
-
-### Defensive Practice
-- Vulnerability management
-- Log analysis and investigation
-- Incident response fundamentals
-- Detection engineering concepts
-
-### Scripting and Utilities
-- PowerShell
-- Bash
-- Python
-- SQL
-- C#
+**Focus:** Defense-in-depth, zero-trust principles, continuous validation
 
 ---
 
-## 📜 Certifications
+## 🛠️ Tech Stack
 
-- TryHackMe Cyber Security 101 (SEC1), Feb 2026
-- ISO 27001 Lead Auditor, GRC Mastery, Sept 2025
-- Cyber Security Governance, Risk, and Compliance, GRC Mastery, Sept 2025
-- CompTIA Security+ (SY0-701), Aug 2025
-- Cybersecurity First Responder, Aug 2025
-- ISC2 Certified in Cybersecurity (CC), Dec 2023
-- Google Cybersecurity Certificate, Oct 2023
+**Security Tools**
+- Offensive: Metasploit, Burp Suite, Nmap, Hydra, Custom Tooling
+- Defensive: OPNsense, WireGuard, Security Onion
+- Analysis: Wireshark, tcpdump, Volatility
 
----
+**Infrastructure**
+- Virtualization: Proxmox, VMware
+- Networking: VLANs, VPN, Firewall Architecture
+- Storage: TrueNAS, ZFS
 
-## 📚 Extended Learning and Practice
+**Development**
+- Languages: Python, Bash
+- Tools: Git, Docker, Ansible
+- Platforms: Linux (Debian, Kali), Windows
 
-- TryHackMe: https://tryhackme.com/p/MrR3bu5
-- Hack The Box: https://app.hackthebox.com/profile/1795061
-- Cybrary: https://app.cybrary.it/browse/eguzman
-
----
-
-## 📌 Featured Projects
-
-### Security Home Lab
-Enterprise style lab built on Proxmox with segmented networks, bastion access, Terraform automation, and documented troubleshooting workflows.
-
-### Network Segmentation Architecture
-Defined trust boundaries and access models aligned to least privilege design.
-
-### Terraform Automation, Proxmox
-Secure VM lifecycle automation using API tokens and role based permissions.
-
-## How This Fits Together
-- `security-homelab` is the core environment
-- `secure-remote-access` defines controlled access paths
-- `security-iac` builds infrastructure through automation
-- `security-ai-labs` explores experimental detection concepts
+**Cloud & DevSecOps**
+- Cloud: AWS, Azure basics
+- CI/CD: GitHub Actions
+- IaC: Terraform basics
 
 ---
 
-## 💼 Professional Background
-Principal IT Analyst with more than fifteen years across infrastructure, systems administration, and IT operations. Lead teams and security adjacent initiatives within the public sector, with experience in identity governance, endpoint hardening, audit support, and incident response preparation.
+## 📚 Continuous Learning
+
+**Active Training**
+- HackTheBox Pro Labs (Dante, Expressway)
+- CTF competitions and challenges
+- Security research and tool development
+- Homelab experimentation
+
+**Certifications & Skills**
+- Offensive Security Techniques
+- Network Security Architecture
+- Python Security Automation
+- Incident Response
 
 ---
 
-## 📫 Connect
-- LinkedIn: https://linkedin.com/in/errik-guzman
+## 💼 Professional Focus
+
+Looking for opportunities in:
+- **Security Leadership**: Sr. SRE, Security Architect roles
+- **Offensive Security**: Penetration testing, red team
+- **Security Engineering**: Infrastructure security, automation
+
+Particularly interested in companies that value:
+- Innovation and cutting-edge technology
+- Security-first culture
+- Continuous learning
+- Hands-on technical leadership
+
+---
+
+## 📫 Connect With Me
+
+**Professional:** [LinkedIn](https://www.linkedin.com/in/errik-guzman/)  
+**Location:** California  
+**Email:** Available on request
+
+Open to discussing security projects, collaboration opportunities, or just talking shop about offensive security and infrastructure hardening.
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MrR3bu5&show_icons=true&theme=dark&hide_border=true)
+
+---
+
+## 🎓 Philosophy
+
+**Security through understanding.** The best defenders think like attackers. My homelab is where I break things to understand how to protect them better.
+
+**Document everything.** Security implementations without documentation are security theater. Every project includes comprehensive guides and validation scripts.
+
+**Continuous improvement.** Security is a journey, not a destination. Regular testing, monitoring, and iteration are essential to staying ahead of threats.
+
+---
+
+**Note:** Projects marked as "Active Development" are living repositories that evolve over time, demonstrating continuous improvement and real-world security practices.
